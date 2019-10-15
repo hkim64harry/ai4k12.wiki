@@ -1,4 +1,4 @@
-# AI4K12 initiatives 정리 for 한국.
+# AI4K12 initiatives (초중고를 위한 인공지능 교육) 정리 
 
 ### 배경
 * 2018년에 미국 AAAI와 CSTA가 jointly sponsored 해서 시작된 initiative. 2018년 10월에 첫 심포지엄이 열렸음. 2019년 3월에 NSF에서 funding을 받아서 시작. [참조](https://github.com/hkim64harry/ai4k12/blob/master/AAAI%20AI4K12%20Launch%20Release.pdf)
@@ -31,6 +31,9 @@
     - 마이크로소프트 azure
     - intel
     - google
+  + 연구논문
+    - 김수환, 김성훈, 학술대회 논문 2019
+    - 김양은, 고려대 교육대학원 논문, 윤리. 2019
 
   + 
 
