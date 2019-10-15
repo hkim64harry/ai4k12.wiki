@@ -1,8 +1,8 @@
 # AI4K12 initiatives 정리 for 한국.
 
 ### 배경
-* 2018년에 미국 AAAI와 CSTA가 jointly sponsored 해서 시작된 initiative. 2018년 10월에 첫 심포지엄이 열렸음. 2019년 3월에 NSF에서 funding을 받아서 시작.
-* 링크는 [AI4K12.org](AI4K12.org) 
+* 2018년에 미국 AAAI와 CSTA가 jointly sponsored 해서 시작된 initiative. 2018년 10월에 첫 심포지엄이 열렸음. 2019년 3월에 NSF에서 funding을 받아서 시작. [참조](https://github.com/hkim64harry/ai4k12/blob/master/AAAI%20AI4K12%20Launch%20Release.pdf)
+* initiative의 링크는 [AI4K12.org](AI4K12.org) 
 * The AI for K-12 steering committee members are: 
   + David Touretzky, Carnegie Mellon University (chair)
   + Christina Gardner-McCune, University of Florida (co-chair)
